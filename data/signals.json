@@ -3,6 +3,22 @@
   {
    "mesa": "cripto",
    "ativo": "BTCUSDT",
+   "hora": "2026-12-02T10:30:30+00:00",
+   "preco": 59655.41,
+   "resultado": "sem_sinal",
+   "briefing": {
+    "volatilidade": "normal",
+    "evitar_operar": false
+   },
+   "contexto": {
+    "fase": "tendencia_baixa",
+    "always_in": "venda",
+    "forca": 3
+   }
+  },
+  {
+   "mesa": "cripto",
+   "ativo": "BTCUSDT",
    "hora": "2026-12-02T07:46:04+00:00",
    "preco": 60007.54,
    "resultado": "sem_sinal",
@@ -799,23 +815,7 @@
     "always_in": "venda",
     "forca": 4
    }
-  },
-  {
-   "mesa": "cripto",
-   "ativo": "BTCUSDT",
-   "hora": "2026-11-29T08:37:49+00:00",
-   "preco": 58878.12,
-   "resultado": "sem_sinal",
-   "briefing": {
-    "volatilidade": "normal",
-    "evitar_operar": false
-   },
-   "contexto": {
-    "fase": "range",
-    "always_in": "neutro",
-    "forca": 6
-   }
   }
  ],
- "atualizado": "2026-12-02T07:46:04+00:00"
+ "atualizado": "2026-12-02T10:30:30+00:00"
 }
